@@ -75,7 +75,7 @@ export const content = {
       headline:
         "Je conçois des expériences web rapides, élégantes et pensées pour les vrais besoins métier.",
       summary:
-        "Élève ingénieur en informatique à l'ENICarthage, je développe des interfaces modernes, des backends robustes et des outils digitaux propres. Mon objectif : transformer une idée complexe en produit fiable, fluide et prêt à évoluer.",
+        "Ingénieur informatique formé à l'ENICarthage, je développe des interfaces modernes, des backends robustes et des outils digitaux propres. Mon objectif : transformer une idée complexe en produit fiable, fluide et prêt à évoluer.",
       location: "Tunis, Tunisie"
     },
     metrics: [
@@ -378,7 +378,7 @@ export const content = {
       eyebrow: "Full Stack Developer",
       headline: "I design fast, polished web experiences shaped around real business needs.",
       summary:
-        "Computer engineering student at ENICarthage, building modern interfaces, robust backends and clean digital tools. I turn complex ideas into reliable, smooth and scalable products.",
+        "Computer engineer trained at ENICarthage, building modern interfaces, robust backends and clean digital tools. I turn complex ideas into reliable, smooth and scalable products.",
       location: "Tunis, Tunisia"
     },
     metrics: [
@@ -677,7 +677,7 @@ export const content = {
       eyebrow: "مطور Full Stack",
       headline: "أصمم تجارب ويب سريعة وأنيقة مبنية حول احتياجات العمل الحقيقية.",
       summary:
-        "طالب هندسة إعلامية في ENICarthage، أطور واجهات حديثة، خلفيات قوية وأدوات رقمية منظمة. هدفي تحويل الأفكار المعقدة إلى منتجات موثوقة، سلسة وقابلة للتوسع.",
+        "مهندس إعلامية متخرج من ENICarthage، أطور واجهات حديثة، خلفيات قوية وأدوات رقمية منظمة. هدفي تحويل الأفكار المعقدة إلى منتجات موثوقة، سلسة وقابلة للتوسع.",
       location: "تونس، تونس"
     },
     metrics: [
