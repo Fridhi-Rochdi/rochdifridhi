@@ -24,7 +24,10 @@ export const profile = {
   website: "https://rochdifridhi.vercel.app",
   cvFr: "/Rochdi_Fridhi_CV_FR.pdf",
   cvEn: "/Rochdi_Fridhi_Resume.pdf",
-  heroImage: "/rochdi-hero.jpg"
+  heroImage: "/images/anime-portrait.webp",
+  photo: "/images/rochdi-photo.jpg",
+  poster: "/images/affiche-wanted.webp",
+  gallery: ["/images/anime-dos.webp", "/images/anime-pied.webp", "/images/anime-portrait.webp"]
 };
 
 export const navLinks = [
@@ -33,6 +36,7 @@ export const navLinks = [
   ["experience", "#experience"],
   ["projects", "#projects"],
   ["stack", "#stack"],
+  ["gallery", "#gallery"],
   ["faq", "#faq"],
   ["contact", "#contact"]
 ] as const;
@@ -54,6 +58,7 @@ export const content = {
       experience: "Expérience",
       projects: "Projets",
       stack: "Stack",
+      gallery: "Galerie",
       faq: "FAQ",
       contact: "Contact"
     },
@@ -286,6 +291,14 @@ export const content = {
       { title: "Choufli Code 2.0 Programming Contest", result: "2ème place nationale", period: "Mar. 2024" },
       { title: "Codeforces Specialist", result: "Profil compétitif actif", period: "2024 - présent" }
     ],
+    gallerySection: {
+      eyebrow: "Côté créatif",
+      title: "Un développeur avec une autre énergie",
+      description: "Des illustrations anime réalisées à partir de ma photo : la même passion pour la tech, dans un autre style.",
+      alts: ["Rochdi Fridhi en style anime, vu de dos", "Rochdi Fridhi en style anime, en pied", "Rochdi Fridhi en style anime, portrait rapproché"],
+      posterAlt: "Affiche humoristique style « Wanted » de Rochdi Fridhi",
+      posterCaption: "Recherché… uniquement pour ses compétences 😉"
+    },
     faqSection: {
       eyebrow: "FAQ",
       title: "Questions fréquentes",
@@ -358,6 +371,7 @@ export const content = {
       experience: "Experience",
       projects: "Projects",
       stack: "Stack",
+      gallery: "Gallery",
       faq: "FAQ",
       contact: "Contact"
     },
@@ -585,6 +599,14 @@ export const content = {
       { title: "Choufli Code 2.0 Programming Contest", result: "2nd place nationwide", period: "Mar. 2024" },
       { title: "Codeforces Specialist", result: "Active competitive profile", period: "2024 - present" }
     ],
+    gallerySection: {
+      eyebrow: "Creative side",
+      title: "A developer with a different energy",
+      description: "Anime illustrations based on my photo: the same passion for tech, in another style.",
+      alts: ["Rochdi Fridhi in anime style, seen from behind", "Rochdi Fridhi in anime style, full body", "Rochdi Fridhi in anime style, close-up portrait"],
+      posterAlt: "Humorous \"Wanted\" style poster of Rochdi Fridhi",
+      posterCaption: "Wanted… for his expertise only 😉"
+    },
     faqSection: {
       eyebrow: "FAQ",
       title: "Frequently asked questions",
@@ -657,6 +679,7 @@ export const content = {
       experience: "التجارب",
       projects: "المشاريع",
       stack: "التقنيات",
+      gallery: "معرض",
       faq: "FAQ",
       contact: "تواصل"
     },
@@ -878,6 +901,14 @@ export const content = {
       { title: "Choufli Code 2.0 Programming Contest", result: "المرتبة الثانية وطنيا", period: "مارس 2024" },
       { title: "Codeforces Specialist", result: "نشاط تنافسي مستمر", period: "2024 - الآن" }
     ],
+    gallerySection: {
+      eyebrow: "الجانب الإبداعي",
+      title: "مطوّر بطاقة مختلفة",
+      description: "رسومات أنمي مستوحاة من صورتي: نفس الشغف بالتقنية، بأسلوب آخر.",
+      alts: ["رشدي فريضي بأسلوب أنمي، من الخلف", "رشدي فريضي بأسلوب أنمي، كامل الجسم", "رشدي فريضي بأسلوب أنمي، صورة مقرّبة"],
+      posterAlt: "ملصق فكاهي بأسلوب «مطلوب» لرشدي فريضي",
+      posterCaption: "مطلوب… بسبب خبرته فقط 😉"
+    },
     faqSection: {
       eyebrow: "FAQ",
       title: "أسئلة متكررة",

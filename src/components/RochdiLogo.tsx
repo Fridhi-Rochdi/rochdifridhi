@@ -3,18 +3,23 @@
 import { usePortfolio } from "@/components/PortfolioProvider";
 import { profile } from "@/data/profile";
 
-export function RochdiLogo() {
+export function RochdiLogo({ size = "md", withText = true }: { size?: "md" | "lg"; withText?: boolean }) {
   const { dict } = usePortfolio();
+  const badge = size === "lg" ? "h-24 w-24 text-3xl" : "h-14 w-14 text-xl";
 
   return (
     <span className="inline-flex items-center gap-3" aria-label={profile.name}>
-      <span className="grid h-10 w-10 place-items-center border border-white/14 bg-white text-sm font-black text-black shadow-[0_0_40px_rgba(49,112,255,0.22)]">
-        R
+      <span className={`grid ${badge} shrink-0 place-items-center rounded-full bg-ink leading-none text-white`}>
+        <span className="marker -rotate-6">
+          R<span className="text-accent">F</span>
+        </span>
       </span>
-      <span className="leading-none">
-        <span className="block text-sm font-semibold text-white">{profile.name}</span>
-        <span className="mt-1 block font-mono text-[10px] uppercase text-white/42">{dict.shortRole}</span>
-      </span>
+      {withText ? (
+        <span className="hidden leading-none sm:block">
+          <span className="block text-sm font-extrabold uppercase tracking-[0.12em] text-ink">{profile.name}</span>
+          <span className="mt-1.5 block text-[10px] font-semibold uppercase tracking-[0.25em] text-ink/60">{dict.shortRole}</span>
+        </span>
+      ) : null}
     </span>
   );
 }

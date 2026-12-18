@@ -10,51 +10,51 @@ export function EducationSection() {
   const { dict } = usePortfolio();
 
   return (
-    <section id="education" className="border-b border-white/[0.07] py-20 sm:py-24">
+    <section id="education" className="bg-white py-16 sm:py-24">
       <Container>
         <SectionHeader
           eyebrow={dict.educationSection.eyebrow}
           title={dict.educationSection.title}
           description={dict.educationSection.description}
         />
-        <div className="grid gap-4 lg:grid-cols-2">
-          <div className="grid gap-4">
+        <div className="grid gap-12 lg:grid-cols-2">
+          <div className="grid content-start gap-8">
             {dict.education.map((item, index) => {
               const Icon = educationIcons[index];
               return (
                 <Reveal key={item.school} delay={index * 0.05}>
-                  <article className="border border-white/[0.08] bg-[#0d1016] p-6">
-                    <div className="flex items-start gap-4">
-                      <span className="grid h-11 w-11 shrink-0 place-items-center border border-white/10 bg-white/[0.05] text-mint">
-                        <Icon className="h-5 w-5" />
-                      </span>
-                      <div>
-                        <p className="font-mono text-xs uppercase text-white/38">{item.period}</p>
-                        <h3 className="mt-2 text-xl font-semibold text-white">{item.school}</h3>
-                        <p className="mt-2 text-sm text-white/55">{item.title}</p>
-                        <p className="mt-2 text-sm text-white/38">{item.place}</p>
-                      </div>
+                  <article className="flex items-start gap-5">
+                    <span className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-accent text-ink">
+                      <Icon className="h-5 w-5" />
+                    </span>
+                    <div>
+                      <p className="text-xs font-bold uppercase tracking-[0.2em] text-ink/55">{item.period}</p>
+                      <h3 className="mt-2 text-lg font-extrabold text-ink underline decoration-accent decoration-4 underline-offset-[6px]">
+                        {item.school}
+                      </h3>
+                      <p className="mt-3 text-[15px] leading-7 text-ink/85">{item.title}</p>
+                      <p className="mt-1 text-sm text-ink/55">{item.place}</p>
                     </div>
                   </article>
                 </Reveal>
               );
             })}
           </div>
-          <div className="grid gap-4">
+          <div className="grid content-start gap-8">
             {dict.achievements.map((item, index) => {
               const Icon = achievementIcons[index];
               return (
                 <Reveal key={item.title} delay={index * 0.05}>
-                  <article className="border border-white/[0.08] bg-[#0d1016] p-6">
-                    <div className="flex items-start gap-4">
-                      <span className="grid h-11 w-11 shrink-0 place-items-center border border-white/10 bg-white/[0.05] text-blue-300">
-                        <Icon className="h-5 w-5" />
-                      </span>
-                      <div>
-                        <p className="font-mono text-xs uppercase text-white/38">{item.period}</p>
-                        <h3 className="mt-2 text-xl font-semibold text-white">{item.title}</h3>
-                        <p className="mt-2 text-sm text-mint">{item.result}</p>
-                      </div>
+                  <article className="flex items-start gap-5">
+                    <span className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-ink text-accent">
+                      <Icon className="h-5 w-5" />
+                    </span>
+                    <div>
+                      <p className="text-xs font-bold uppercase tracking-[0.2em] text-ink/55">{item.period}</p>
+                      <h3 className="mt-2 text-lg font-extrabold text-ink underline decoration-accent decoration-4 underline-offset-[6px]">
+                        {item.title}
+                      </h3>
+                      <p className="mt-3 text-[15px] leading-7 text-ink/85">{item.result}</p>
                     </div>
                   </article>
                 </Reveal>

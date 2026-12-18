@@ -4,50 +4,45 @@ import { Container } from "@/components/Container";
 import { SectionHeader } from "@/components/SectionHeader";
 import { Reveal } from "@/components/animations/Reveal";
 import { usePortfolio } from "@/components/PortfolioProvider";
-import { skillGroupIcons } from "@/data/profile";
 
 export function StackSection() {
   const { dict } = usePortfolio();
   const marqueeItems = dict.skillGroups.flatMap((group) => group.items);
 
   return (
-    <section id="stack" className="overflow-hidden border-b border-white/[0.07] py-20 sm:py-24">
+    <section id="stack" className="overflow-hidden bg-white py-16 sm:py-24">
       <Container>
         <SectionHeader
           eyebrow={dict.stackSection.eyebrow}
           title={dict.stackSection.title}
           description={dict.stackSection.description}
         />
-        <div className="grid gap-4 lg:grid-cols-4">
-          {dict.skillGroups.map((group, index) => {
-            const Icon = skillGroupIcons[index];
-            return (
-              <Reveal key={group.label} delay={index * 0.05}>
-                <article className="h-full border border-white/[0.08] bg-[#0d1016] p-5">
-                  <div className="mb-5 flex items-center gap-3">
-                    <span className="grid h-10 w-10 place-items-center border border-white/10 bg-white/[0.05] text-white">
-                      <Icon className="h-5 w-5" />
-                    </span>
-                    <h3 className="text-lg font-semibold text-white">{group.label}</h3>
-                  </div>
-                  <div className="flex flex-wrap gap-2">
-                    {group.items.map((item) => (
-                      <span key={item} className="border border-white/10 bg-white/[0.035] px-2.5 py-1.5 font-mono text-[10px] uppercase text-white/52">
+        <Reveal>
+          <div className="mx-auto max-w-5xl rounded-2xl bg-accent px-6 py-12 text-center sm:px-12">
+            <div className="grid gap-8">
+              {dict.skillGroups.map((group) => (
+                <div key={group.label}>
+                  <h3 className="marker text-2xl text-ink sm:text-3xl">{group.label}</h3>
+                  <p className="mt-3 text-lg font-extrabold uppercase leading-relaxed tracking-[0.06em] sm:text-xl">
+                    {group.items.map((item, index) => (
+                      <span key={item} className={index % 2 === 0 ? "text-white [text-shadow:1px_1px_0_#111111] sm:[text-shadow:2px_2px_0_#111111]" : "text-ink"}>
                         {item}
+                        {index < group.items.length - 1 ? " " : ""}
                       </span>
                     ))}
-                  </div>
-                </article>
-              </Reveal>
-            );
-          })}
-        </div>
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </Reveal>
       </Container>
-      <div className="mt-12 border-y border-white/[0.08] bg-white/[0.02] py-4">
-        <div className="marquee flex w-[200%] gap-3 font-mono text-xs uppercase text-white/36">
+      <div className="mt-16 -rotate-1 bg-ink py-4">
+        <div className="marquee flex w-max gap-8 whitespace-nowrap text-sm font-bold uppercase tracking-[0.2em] text-accent">
           {[...marqueeItems, ...marqueeItems].map((item, index) => (
-            <span key={`${item}-${index}`} className="border border-white/10 bg-white/[0.035] px-4 py-2">
+            <span key={`${item}-${index}`} className="flex items-center gap-8">
               {item}
+              <span className="text-white">✦</span>
             </span>
           ))}
         </div>

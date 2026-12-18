@@ -1,18 +1,22 @@
-﻿import type { Config } from "tailwindcss";
+import type { Config } from "tailwindcss";
 
 const config: Config = {
   content: ["./src/**/*.{ts,tsx}"],
   theme: {
     extend: {
       colors: {
-        graphite: "#06070a",
-        panel: "#0d1016",
-        electric: "#3170ff",
-        violetia: "#8957ff",
-        mint: "#48e0ad"
+        accent: "#4fc3f7",
+        "accent-soft": "#b3e5fc",
+        ink: "#111111",
+        slate: "#32323a"
+      },
+      fontFamily: {
+        sans: ["var(--font-montserrat)", "ui-sans-serif", "system-ui", "sans-serif"],
+        marker: ["var(--font-marker)", "var(--font-montserrat)", "cursive"]
       },
       boxShadow: {
-        command: "0 36px 100px rgba(0, 0, 0, 0.58)"
+        pop: "6px 6px 0 0 #111111",
+        "pop-accent": "6px 6px 0 0 #4fc3f7"
       }
     }
   },

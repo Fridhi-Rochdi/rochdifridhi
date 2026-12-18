@@ -1,5 +1,20 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
+import { Montserrat, Permanent_Marker } from "next/font/google";
 import "./globals.css";
+
+const montserrat = Montserrat({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700", "800"],
+  variable: "--font-montserrat",
+  display: "swap"
+});
+
+const marker = Permanent_Marker({
+  subsets: ["latin"],
+  weight: "400",
+  variable: "--font-marker",
+  display: "swap"
+});
 
 export const metadata: Metadata = {
   title: "Rochdi Fridhi | Développeur Full Stack",
@@ -17,7 +32,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" data-theme="dark">
+    <html lang="en" className={`${montserrat.variable} ${marker.variable}`}>
       <body>{children}</body>
     </html>
   );
